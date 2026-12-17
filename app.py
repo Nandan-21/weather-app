@@ -6,7 +6,7 @@ import os #Operating System related functions will be loaded ( already in python
 load_dotenv()
 
 st.set_page_config(page_title='Weather App',page_icon='⛅')
-API_KEY = os.getenv('Weather_API_KEY')
+API_KEY = os.getenv('WEATHER_API_KEY')
 
 st.title("WEATHER APP🌦️")
 st.write('Enter the city name and click the button to fetch weather data')
@@ -115,4 +115,8 @@ if(st.button('Fetch weather data')):
 
 # github :
 # git init (for connection) -> git remote add origin ink(for connecting repo) -> git add . ( files added into stagging area)
-# git commit(current snapshot) -m  'message'
+# git commit(current snapshot) -m  'message' -> git push origin main
+
+
+
+# Deployment : streamlit own cloud 
